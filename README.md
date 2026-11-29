@@ -8,12 +8,6 @@
 - 🎓 **Informatics Engineering (Teknik Informatika)** student at **Universitas Sangga Buana YPKP Bandung**
 - 💻 **Software Engineer** specializing in **Fullstack Development** & **Web Development**
 - 🚀 Experienced in building scalable web applications, REST APIs, desktop kiosk software, cross-platform mobile apps, and AI/RAG integrations
-- 🛠️ Featured Repositories & Projects:
-  - **Pabrik Pro API (`pabrik-pro-api`)** — Three-phase factory Inventory Control System with BOM auto-deduction & RBAC (Laravel, MySQL, Flutter)
-  - **Snapbox Kiosk (`snapbox-kiosk`)** — Automated desktop photo booth kiosk with dual-preview strip selection & ZIP email delivery (Electron, Node.js)
-  - **BengkelML (`bengkelml-web`)** — Interactive Mobile Legends rank-boosting calculator & order estimator deployed on Vercel
-  - **WA RAG Assistant (`wa-rag-assistent`)** — WhatsApp group summarization & Q&A bot powered by RAG, ChromaDB, FAISS, and Gemini API (Python)
-  - **Kenae Media Player** — Frame-by-frame animation review media player built for studio production pipelines (Python, PyQt5, OpenCV)
 
 ---
 
