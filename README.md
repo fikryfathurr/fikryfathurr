@@ -1,5 +1,5 @@
 
-<h1 align="center">Hi 👋, I'm Fikry Fathurrahman, A.Md.Kom.</h1>
+<h1 align="center">Hi 👋, I'm Fikry, A.Md.Kom.</h1>
 <h3 align="center">Software Engineer focusing on Fullstack & Web Development | Informatics Engineering Student from Indonesia 🇮🇩</h3>
 
 ---
